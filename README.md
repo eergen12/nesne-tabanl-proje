@@ -10,4 +10,4 @@ kişinin aldığı parayı kaç ay taksitle ve ay ay ne kadar ödeyeceğini hesa
 # Geliştiriciler
 
 - Muhammed Efe
-
+- Can Kayra Deliduman
